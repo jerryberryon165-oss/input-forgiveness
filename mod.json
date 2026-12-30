@@ -1,0 +1,56 @@
+{
+  "geode": "6.2.0",
+  "gd": {
+    "win": "2.2091",
+    "android": "2.2091",
+    "mac": "2.2091",
+    "ios": "2.2091"
+  },
+  "id": "player.input-forgiveness",
+  "name": "Input Forgiveness",
+  "version": "v1.1.0",
+  "developer": "player",
+  "description": "Forgives early clicks and late releases. Progress is not saved while enabled.",
+  "settings": {
+    "enabled": {
+      "type": "bool",
+      "name": "Enabled",
+      "default": true
+    },
+    "early-ticks": {
+      "type": "int",
+      "name": "Early click ticks",
+      "default": 6,
+      "min": 2,
+      "max": 16,
+      "control": {
+        "slider": true
+      }
+    },
+    "late-ticks": {
+      "type": "int",
+      "name": "Late release ticks",
+      "default": 6,
+      "min": 2,
+      "max": 16,
+      "control": {
+        "slider": true
+      }
+    },
+    "wave-enabled": {
+      "type": "bool",
+      "name": "Wave adjustment",
+      "default": false
+    },
+    "wave-ticks": {
+      "type": "int",
+      "name": "Wave ticks",
+      "default": 2,
+      "min": 2,
+      "max": 16,
+      "control": {
+        "slider": true
+      }
+    }
+  }
+}
